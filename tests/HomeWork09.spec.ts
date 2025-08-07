@@ -5,7 +5,7 @@ import { StatusCodes } from 'http-status-codes'
 // PUT requests
 test('PUT request, order with correct data should receive 200', async ({ request }) => {
   const requestParameters = {
-    api_key: '1234567890123456' ,
+    api_key: '1234567890123456',
   }
   const requestBody = {
     status: 'OPEN',
@@ -26,7 +26,7 @@ test('PUT request, order with correct data should receive 200', async ({ request
 
 test('PUT request, order with incorrect data should receive 400', async ({ request }) => {
   const requestParameters = {
-    api_key: '1234567890123456' ,
+    api_key: '1234567890123456',
   }
   const requestBody = {
     status: 'CLOSED',
@@ -47,7 +47,7 @@ test('PUT request, order with incorrect data should receive 400', async ({ reque
 
 test('PUT request, order with wrong api_key should receive 400', async ({ request }) => {
   const requestParameters = {
-    api_key: '0' ,
+    api_key: '0',
   }
   const requestBody = {
     status: 'CLOSED',
@@ -69,7 +69,7 @@ test('PUT request, order with wrong api_key should receive 400', async ({ reques
 //DELETE requests
 test('DELETE order with correct data should receive 204', async ({ request }) => {
   const requestParameters = {
-    api_key: '1234567890123456' ,
+    api_key: '1234567890123456',
   }
   const response = await request.delete('https://backend.tallinn-learning.ee/test-orders/2', {
     headers: requestParameters,
@@ -81,7 +81,7 @@ test('DELETE order with correct data should receive 204', async ({ request }) =>
 
 test('DELETE order with incorrect data should receive 400', async ({ request }) => {
   const requestParameters = {
-    api_key: '1234567890123456' ,
+    api_key: '1234567890123456',
   }
   const response = await request.delete('https://backend.tallinn-learning.ee/test-orders/abc', {
     headers: requestParameters,
